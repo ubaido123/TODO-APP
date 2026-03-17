@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> TODO App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>My Tasks</h1>
+    <div class="dashboard">
+  <div class="card">
+    <h2>Total Tasks</h2>
+    <p id="total-count">0</p>
+  </div>
+  <div class="card">
+    <h2>Completed</h2>
+    <p id="completed-count">0</p>
+  </div>
+  <div class="card">
+    <h2>Pending</h2>
+    <p id="pending-count">0</p>
+  </div>
+</div>
+
+    <form class="todo-form">
+      <input id="todo-input" placeholder="Add a new task..." autocomplete="off">
+      <button id="add-button" type="submit">+</button>
+    </form>
+
+    <ul id="todo-list">
+      <li class="todo">
+        <input type="checkbox" id="task-1">
+        <label class="custom-checkbox" for="task-1"></label>
+        <span class="todo-text">Finish HTML & CSS project</span>
+        <button class="delete-button" type="button">✕</button>
+      </li>
+
+      <li class="todo">
+        <input type="checkbox" id="task-2">
+        <label class="custom-checkbox" for="task-2"></label>
+        <span class="todo-text">Practice keyboard praise style</span>
+        <button class="delete-button" type="button">✕</button>
+      </li>
+    </ul>
+  </div>
+  <script src="index.js"></script>
+
+</body>
+</html>
